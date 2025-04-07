@@ -25,7 +25,7 @@ O template é dividido nas seguintes seções principais:
 6. **Áudio:** Descreve a trilha sonora, efeitos sonoros, dublagem e som ambiente.
 
 
-# Sumário
+## Sumário
 
 1. [Informações Gerais](#1-informações-gerais)<br>
     1.1. [Título do Jogo](#11-título-do-jogo)  
