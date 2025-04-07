@@ -23,10 +23,7 @@ O template é dividido nas seguintes seções principais:
 4. **Design de Níveis:** Estrutura, mapas, desafios, fluxo e balanceamento de dificuldade dos níveis.
 5. **Arte e Estilo Visual:** Detalha o estilo artístico, personagens, cenários, interface do usuário e paleta de cores.
 6. **Áudio:** Descreve a trilha sonora, efeitos sonoros, dublagem e som ambiente.
-7. **Progresso e Salvamento:** Explica os sistemas de progressão e salvamento do jogo.
-8. **Monetização:** Detalha o modelo de negócio e itens pagos.
-9. **Testes e Qualidade:** Plano de testes e coleta de feedback dos jogadores.
-10. **Conclusão:** Resume os principais pontos do GDD e os próximos passos no desenvolvimento do jogo.
+
 
 # Sumário
 
