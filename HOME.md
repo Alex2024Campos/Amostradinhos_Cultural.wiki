@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://i.ibb.co/56s7K8j/292330192-445386850928422-7259301303587158181-n-jpg.png" alt="Minimalist RPG GDD Banner">
-</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
@@ -12,7 +10,17 @@
 
 ## Objetivo
 
-xxxxxx
+- Desenvolver um projeto em grupo, com o objetivo de criar um jogo digital para apresentar na mostra cultural de 2025.
+
+## Grupo:
+
+- Alex Campos de Oliveira
+
+- Felipe Mussato Rodrigues
+
+- Guilherme Henrique 
+
+- Kauan Merida
 
 ## Estrutura do Documento
 
