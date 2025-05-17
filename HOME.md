@@ -1,36 +1,16 @@
-
-
-<p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/Versão-0.2.9-blue?style=for-the-badge" alt="Versão">
-    <img src="https://img.shields.io/badge/Markdown-%23%23302c9b.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-
-</p>
-
 ## Objetivo
 
-- Desenvolver um projeto em grupo, com o objetivo de criar um jogo digital para apresentar na mostra cultural de 2025.
-
-## Grupo:
+- Desenvolver o protótipo e o produto final de um aplicativo mobile, proposto pela Prof. Aline F. Brito do 3° MTEC em Desenvolvimento de Jogos Digitais, 2025.
+## Dupla:
 
 - Alex Campos de Oliveira
-
-- Felipe Mussato Rodrigues
-
-- Guilherme Henrique 
-
 - Kauan Merida
 
 ## Estrutura do Documento
 
-O template é dividido nas seguintes seções principais:
-1. **Informações Gerais:** Detalha as informações básicas sobre o jogo, como título, plataforma, gênero e público-alvo.
-2. **Mecânicas de Jogo:** Descreve as regras, controles, objetivos, sistema de pontuação, interações, progressão, IA, dinâmicas e economia do jogo.
-3. **Narrativa:** Apresenta a história principal, personagens, cenários, missões e diálogos do jogo.
-4. **Design de Níveis:** Estrutura, mapas, desafios, fluxo e balanceamento de dificuldade dos níveis.
-5. **Arte e Estilo Visual:** Detalha o estilo artístico, personagens, cenários, interface do usuário e paleta de cores.
-6. **Áudio:** Descreve a trilha sonora, efeitos sonoros, dublagem e som ambiente.
+ Essa documentação é dividida em:
+1. **Pesquisa:** Apresenta as informações do jogo utilizado de referência para a prototipação e desenvolvimento do aplicativo mobile.
+2. **Protótipo:** Descreve sobre a prototipação do aplicativo mobile e suas funcionalidades.
 
 
 ## Sumário
@@ -39,24 +19,3 @@ O template é dividido nas seguintes seções principais:
 
 
 2. [Protótipo](#2-Protótipo)<br>
-
-
-3. [Narrativa](#3-narrativa)<br>
-    3.1. [História Principal](#31-história-principal)  
-    3.2. [Personagens](#32-personagens)  
-    3.3. [Cenários](#33-cenários)  
-    3.4. [Missões e Quests](#34-missões-e-quests)  
-
-4. [Design de Níveis](#4-design-de-níveis)<br>
-    4.1. [Estrutura dos Níveis](#41-estrutura-dos-níveis)  
-    4.2. [Mapas e Layouts](#42-mapas-e-layouts)  
-
-5. [Arte e Estilo Visual](#5-arte-e-estilo-visual)<br>
-    5.1. [Estilo Artístico](#51-estilo-artístico)  
-    5.2. [Personagens e Animações](#52-personagens-e-animações)  
-    5.3. [Cenários e Ambientes](#53-cenários-e-ambientes)  
-    5.4. [Interface do Usuário (UI)](#54-interface-do-usuário-ui)  
-    5.5. [Paleta de Cores](#55-paleta-de-cores)  
-
-6. [Áudio](#6-áudio)<br>
-    6.1. [Efeitos Sonoros](#62-efeitos-sonoros)
