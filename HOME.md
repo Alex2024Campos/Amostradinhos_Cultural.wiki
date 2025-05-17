@@ -35,17 +35,11 @@ O template é dividido nas seguintes seções principais:
 
 ## Sumário
 
-1. [Informações Gerais](#1-informações-gerais)<br>
-    1.1. [Título do Jogo](#11-título-do-jogo)  
-    1.2. [Plataforma](#12-plataforma)  
-    1.3. [Gênero](#13-gênero)  
-    1.4. [Público-Alvo](#14-público-alvo)  
-    1.5. [Visão Geral do Jogo](#15-visão-geral-do-jogo)  
+1. [Pesquisa](#1-Pesquisa)<br>
 
-2. [Mecânicas de Jogo](#2-mecânicas-de-jogo)<br>
-    2.1. [Regras Básicas](#21-regras-básicas)  
-    2.2. [Controles](#22-controles)  
-    2.3. [Objetivos e Metas](#23-objetivos-e-metas)  
+
+2. [Protótipo](#2-Protótipo)<br>
+
 
 3. [Narrativa](#3-narrativa)<br>
     3.1. [História Principal](#31-história-principal)  
