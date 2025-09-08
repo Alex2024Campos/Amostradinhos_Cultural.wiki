@@ -20,10 +20,10 @@
 
 11. [Arena](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/11.-Arena) <br>
 
-12. [Cena Geral](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/15.-Cena-Geral)
+12. [Cena Geral](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/12.-Cena-Geral)
 
-13. [Diagrama-de-Classes-UML](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/12.-Diagrama-de-Classes-UML) <br>
+13. [Diagrama-de-Classes-UML](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/13.-Diagrama-de-Classes-UML) <br>
 
-14. [Referências](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/13.-Refer%C3%AAncias) <br>
+14. [Referências](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/14.-Refer%C3%AAncias) <br>
 
 15. [Relatório das Duplas](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/15.-Relat%C3%B3rio)
