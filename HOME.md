@@ -11,20 +11,6 @@
 - Guilherme Henrique
 - Kauan Merida
 
-### Tópicos:
-
-<p align="center">
-  <img src="https://i.ibb.co/56s7K8j/292330192-445386850928422-7259301303587158181-n-jpg.png" alt="Minimalist RPG GDD Banner">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/Versão-0.2.9-blue?style=for-the-badge" alt="Versão">
-  <img src="https://img.shields.io/badge/Markdown-%23%23302c9b.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-
-</p>
-
 ## Grupo:
 
  Alex Campos de Oliveira
@@ -36,6 +22,10 @@
  Kauan Merida
 
 ## Gameplay:
+https://youtu.be/-Vj46PpxER4
+
+## Drive:
+https://drive.google.com/drive/folders/1b5cOaDJcH0FncRBoisP9hLeHRkeLFu4Y?usp=sharing
 
 ## Estrutura do Documento
 
@@ -51,6 +41,7 @@ O template é dividido nas seguintes seções principais:
 9. **Testes e Qualidade:** Plano de testes e coleta de feedback dos jogadores.
 10. **Conclusão:** Resume os principais pontos do GDD e os próximos passos no desenvolvimento do jogo.
 -->
+
 # Sumário
 
 1. [Informações Gerais](https://github.com/Alex2024Campos/Amostradinhos_Cultural/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)<br>
